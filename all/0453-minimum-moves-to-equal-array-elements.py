@@ -1,4 +1,6 @@
 '''
+2026/11/01 daily challenge
+
 sorting + greedy method approach
 '''
 
@@ -17,4 +19,14 @@ class Solution:
             ans += curr - prev
             prev = curr
         return ans
+
+
+'''
+oneliner ver
+'''
+
+
+class Solution:
+    def minMoves(self, nums: List[int]) -> int:
+        return sum(nums) - min(nums) * len(nums)
 
