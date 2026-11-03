@@ -1,0 +1,1 @@
+../all/3736-minimum-moves-to-equal-array-elements-iii.py
