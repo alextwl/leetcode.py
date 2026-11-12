@@ -1,5 +1,6 @@
 '''
 2025/02/03 daily challenge
+2026/11/12 daily challenge
 
 one-pass approach
 
@@ -16,16 +17,14 @@ class Solution:
         for a, b in itertools.pairwise(nums):
             if a > b:
                 # decreasing
-                max_len = max(max_len, curr_inc)
                 curr_inc = 1
                 curr_dec += 1
             elif a < b:
                 # increasing
-                max_len = max(max_len, curr_dec)
                 curr_dec = 1
                 curr_inc += 1
             else:
-                max_len = max(max_len, curr_inc, curr_dec)
                 curr_inc = curr_dec = 1
-        return max(max_len, curr_inc, curr_dec)
+            max_len = max(max_len, curr_inc, curr_dec)
+        return max_len
 
