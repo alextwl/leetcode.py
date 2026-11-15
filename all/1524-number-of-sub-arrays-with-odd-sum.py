@@ -1,5 +1,6 @@
 '''
 2025/02/25 daily challenge
+2026/11/15 daily challenge
 
 prefix sum approach
 '''
@@ -86,4 +87,36 @@ class Solution:
                 dp1[i] = dp1[i+1]
 
         return sum(dp1) % 1_000_000_007
+
+
+'''
+space=O(1) dp ver
+'''
+
+
+class Solution:
+    def numOfSubarrays(self, arr: list[int]) -> int:
+        n = len(arr)
+
+        dp00 = dp01 = 0
+        dp10 = dp11 = 0
+
+        if arr[-1] & 1:
+            dp10 = 1
+        else:
+            dp00 = 1
+
+        dp1_sum = dp10
+
+        for i in range(n - 2, -1, -1):
+            if arr[i] & 1:
+                dp11 = (dp00 + 1) % 1_000_000_007
+                dp01 = dp10
+            else:
+                dp01 = (dp00 + 1) % 1_000_000_007
+                dp11 = dp10
+            dp00 = dp01
+            dp10 = dp11
+            dp1_sum += dp10
+        return dp1_sum % 1_000_000_007
 
