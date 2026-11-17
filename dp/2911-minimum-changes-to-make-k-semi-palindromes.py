@@ -1,0 +1,1 @@
+../all/2911-minimum-changes-to-make-k-semi-palindromes.py
