@@ -1,0 +1,1 @@
+../all/2567-minimum-score-by-changing-two-elements.py
