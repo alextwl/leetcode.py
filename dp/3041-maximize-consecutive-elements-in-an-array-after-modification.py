@@ -1,0 +1,1 @@
+../all/3041-maximize-consecutive-elements-in-an-array-after-modification.py
