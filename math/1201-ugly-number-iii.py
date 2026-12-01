@@ -1,0 +1,1 @@
+../all/1201-ugly-number-iii.py
