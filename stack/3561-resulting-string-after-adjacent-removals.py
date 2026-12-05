@@ -1,0 +1,1 @@
+../all/3561-resulting-string-after-adjacent-removals.py
