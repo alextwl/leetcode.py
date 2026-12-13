@@ -1,0 +1,1 @@
+../all/1844-replace-all-digits-with-characters.py
