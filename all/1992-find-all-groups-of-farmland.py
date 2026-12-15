@@ -1,5 +1,6 @@
 '''
 2024/04/20 daily challenge
+2026/12/15 daily challenge
 
 depth first search approach (recursion ver)
 '''
@@ -40,5 +41,33 @@ class Solution:
                 if (rec := dfs(i, j)) is not None:
                     ans.append(rec)
 
+        return ans
+
+
+'''
+greedy method approach
+
+assume each cell is top left corner of a rectangle,
+and mark/visit all cells within the rectangle.
+'''
+
+
+class Solution:
+    def findFarmland(self, land: list[list[int]]) -> list[list[int]]:
+        m, n = len(land), len(land[0])
+
+        ans = []
+        for i, row in enumerate(land):
+            for j in range(n):
+                if row[j]:
+                    x, y = i, j
+                    # mark/visit all cells in the current rectangle
+                    while x < m and land[x][j]:
+                        y = j
+                        while y < n and land[x][y]:
+                            land[x][y] = 0
+                            y += 1
+                        x += 1
+                    ans.append([i, j, x - 1, y - 1])
         return ans
 
