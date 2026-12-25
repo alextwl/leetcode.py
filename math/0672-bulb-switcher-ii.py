@@ -1,0 +1,1 @@
+../all/0672-bulb-switcher-ii.py
