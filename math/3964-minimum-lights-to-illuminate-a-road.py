@@ -1,0 +1,1 @@
+../all/3964-minimum-lights-to-illuminate-a-road.py
